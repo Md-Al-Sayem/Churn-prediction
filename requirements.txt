@@ -1,0 +1,78 @@
+# =================================================================
+# Customer Churn Prediction System - Python Dependencies
+# =================================================================
+#
+# This file lists all Python packages required for the project.
+#
+# LEARNING POINT - Dependency Management:
+# ----------------------------------------
+# requirements.txt is the standard way to manage Python dependencies:
+# 1. Lists exact versions for reproducibility
+# 2. Easy installation: pip install -r requirements.txt
+# 3. Virtual environments keep projects isolated
+# 4. Version pinning prevents breaking changes
+#
+# Semantic Versioning (X.Y.Z):
+# - X: Major version (breaking changes)
+# - Y: Minor version (new features, backward compatible)
+# - Z: Patch version (bug fixes)
+#
+# Version specifiers:
+# - ==X.Y.Z: Exact version (most strict)
+# - >=X.Y.Z: Minimum version
+# - ~=X.Y.Z: Compatible release (X.Y.*)
+# - No specifier: Latest version (risky for production)
+#
+# =================================================================
+
+# Core Machine Learning
+# ---------------------
+scikit-learn==1.3.2         # ML algorithms, preprocessing, evaluation
+numpy==1.24.3               # Numerical computing, arrays, linear algebra
+pandas==2.0.3               # Data manipulation, DataFrames
+joblib==1.3.2               # Model serialization (faster than pickle)
+
+# Web Framework
+# -------------
+Flask==3.0.0                # Web framework for API and UI
+Flask-CORS==4.0.0           # Cross-Origin Resource Sharing support
+Werkzeug==3.0.1             # WSGI utilities (Flask dependency)
+
+# Visualization (Optional)
+# -------------------------
+matplotlib==3.7.2           # Plotting and visualization
+seaborn==0.12.2             # Statistical data visualization
+
+# Development & Utilities
+# ------------------------
+python-dotenv==1.0.0        # Environment variable management
+gunicorn==21.2.0            # Production WSGI server (for deployment)
+
+# =================================================================
+# INSTALLATION INSTRUCTIONS:
+# =================================================================
+#
+# 1. Create virtual environment:
+#    python -m venv venv
+#
+# 2. Activate virtual environment:
+#    - Windows: venv\Scripts\activate
+#    - Mac/Linux: source venv/bin/activate
+#
+# 3. Install dependencies:
+#    pip install -r requirements.txt
+#
+# 4. Verify installation:
+#    pip list
+#
+# =================================================================
+# NOTES:
+# =================================================================
+#
+# - Python 3.11+ recommended
+# - Use virtual environment to avoid conflicts
+# - Update packages: pip install --upgrade -r requirements.txt
+# - Generate requirements: pip freeze > requirements.txt
+# - For production, consider requirements-prod.txt with pinned versions
+#
+# =================================================================

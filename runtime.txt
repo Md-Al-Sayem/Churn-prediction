@@ -1,0 +1,30 @@
+# ============================================================================
+# Python Runtime Specification for Heroku
+# ============================================================================
+#
+# This file tells Heroku which Python version to use.
+#
+# LEARNING POINT - Heroku Python Buildpack:
+# ------------------------------------------
+# Heroku uses "buildpacks" to detect and set up language environments.
+# For Python apps, it looks for runtime.txt to determine version.
+#
+# Format: python-<version>
+#
+# Supported versions: https://devcenter.heroku.com/articles/python-support
+#
+# ============================================================================
+
+python-3.11.5
+
+# ============================================================================
+# NOTES:
+# ============================================================================
+#
+# 1. Use a specific patch version for reproducibility
+# 2. Heroku updates supported versions regularly
+# 3. Check supported versions: https://devcenter.heroku.com/articles/python-runtimes
+# 4. If version not available, Heroku will use default (currently 3.11.x)
+# 5. Update this file when upgrading Python version
+#
+# ============================================================================
